@@ -80,3 +80,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-research-realtime-api) | [README](https://github.com/simoouahbiGHALINOA/eco-research-realtime-api#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-research-realtime-api/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🔬 Research Realtime Api
+
+**About 🧪:** ECO-SYS Research project focused on real-time API 🔎 services, maintained in a dedicated repository.
+
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-research-realtime-api/](https://simoouahbighalinoa.github.io/eco-research-realtime-api/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🌮
+
+🦜 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
